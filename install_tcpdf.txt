@@ -1,0 +1,7 @@
+Para usar a funcionalidade de PDF, você precisa instalar a biblioteca TCPDF:
+
+1. Baixe o TCPDF em: https://tcpdf.org/
+2. Extraia na pasta: c:\xampp\htdocs\sistemaponto\tcpdf\
+3. Ou use Composer: composer require tecnickcom/tcpdf
+
+Alternativamente, o sistema atual gera um HTML formatado que pode ser impresso como PDF pelo navegador.
